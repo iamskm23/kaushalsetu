@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-    .gradient-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0d9488 100%); }
+    .gradient-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 58%, #0d9488 100%); }
     @media print {
       body * { visibility: hidden; }
       #printablePassport, #printablePassport * { visibility: visible; }
@@ -35,22 +35,25 @@
         </div>
       </a>
 
-      <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">
-        <a href="#problem" class="hover:text-teal-600">Problem</a>
-        <a href="#mvp" class="text-teal-700 font-semibold">Live MVP</a>
-        <a href="#whatsapp-sim" class="hover:text-teal-600">Churn Simulator</a>
-        <a href="#roi" class="hover:text-teal-600">ROI Calculator</a>
-        <a href="#analytics" class="hover:text-teal-600">Data &amp; Charts</a>
-        <a href="#team" class="hover:text-teal-600">Team</a>
+      <div class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="#roadmap" class="hover:text-teal-600">Roadmap</a>
+        <a href="#districts" class="hover:text-teal-600">Bihar Map</a>
+        <a href="#naps" class="hover:text-teal-600">MSME Helpdesk</a>
+        <a href="#mvp" class="text-teal-700 font-semibold">Skill Passport</a>
+        <a href="#whatsapp-sim" class="hover:text-teal-600">Retention Bot</a>
+        <a href="#roi" class="hover:text-teal-600">ROI Calc</a>
       </div>
 
-      <a href="#roi" class="bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow transition">
-        Try ROI Calc →
-      </a>
+      <div class="flex items-center gap-2">
+        <button onclick="toggleLang()" id="langBtn" class="text-xs font-bold border border-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-100">EN | हिं</button>
+        <a href="#mvp" class="bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow transition">
+          Live Demo →
+        </a>
+      </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero -->
   <header class="gradient-hero text-white py-16 lg:py-22">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
       <div class="lg:col-span-7">
@@ -59,77 +62,123 @@
           <span>•</span>
           <span>Team iamskm</span>
         </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+        <h1 id="heroTitle" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
           From Counting Certificates to <span class="text-teal-300">Counting Careers</span>
         </h1>
-        <p class="text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl">
-          An outcome-linked, district-level Skill-to-Retention platform built from <strong>Narkatiaganj, West Champaran (Bihar)</strong> for <strong>Viksit Bharat@2047</strong>. We bridge rural talent with verified local jobs through WhatsApp-first onboarding and 1-3-6 month retention tracking.
+        <p id="heroSub" class="text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl">
+          An outcome-linked, district-level Skill-to-Retention platform built from <strong>Narkatiaganj, West Champaran (Bihar)</strong> for <strong>Viksit Bharat@2047</strong>. Sourcing youth via ITIs, colleges &amp; SHGs, delivering smartphone-first digital literacy, and guaranteeing 90+ day retention.
         </p>
         <div class="flex flex-wrap gap-4">
-          <a href="#mvp" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
-            Generate AI Skill Passport
-          </a>
-          <a href="#whatsapp-sim" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl transition">
-            Test Churn-Alert Bot
-          </a>
+          <a href="#mvp" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">Generate AI Skill Passport</a>
+          <a href="#naps" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl transition">MSME NAPS/NATS Helpdesk</a>
         </div>
       </div>
 
-      <!-- Hero Proof Card -->
       <div class="lg:col-span-5 bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-6 shadow-2xl">
         <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-300 mb-4">Founder's Proven HR Benchmark</h3>
         <div class="grid grid-cols-2 gap-4">
-          <div class="bg-slate-900/50 rounded-xl p-4">
-            <div class="text-3xl font-extrabold text-white">400+</div>
-            <div class="text-xs text-slate-300 mt-1">Employees Onboarded &amp; Scaled</div>
-          </div>
-          <div class="bg-slate-900/50 rounded-xl p-4">
-            <div class="text-3xl font-extrabold text-teal-300">92%</div>
-            <div class="text-xs text-slate-300 mt-1">90-Day Retention Achieved</div>
-          </div>
-          <div class="bg-slate-900/50 rounded-xl p-4">
-            <div class="text-3xl font-extrabold text-amber-300">+22%</div>
-            <div class="text-xs text-slate-300 mt-1">Sales Productivity Lift</div>
-          </div>
-          <div class="bg-slate-900/50 rounded-xl p-4">
-            <div class="text-3xl font-extrabold text-white">6+ Yrs</div>
-            <div class="text-xs text-slate-300 mt-1">HR Leadership Experience</div>
-          </div>
+          <div class="bg-slate-900/50 rounded-xl p-4"><div class="text-3xl font-extrabold text-white">400+</div><div class="text-xs text-slate-300 mt-1">Employees Onboarded</div></div>
+          <div class="bg-slate-900/50 rounded-xl p-4"><div class="text-3xl font-extrabold text-teal-300">92%</div><div class="text-xs text-slate-300 mt-1">90-Day Retention</div></div>
+          <div class="bg-slate-900/50 rounded-xl p-4"><div class="text-3xl font-extrabold text-amber-300">+22%</div><div class="text-xs text-slate-300 mt-1">Sales Productivity Lift</div></div>
+          <div class="bg-slate-900/50 rounded-xl p-4"><div class="text-3xl font-extrabold text-white">6+ Yrs</div><div class="text-xs text-slate-300 mt-1">HR Leadership</div></div>
         </div>
-        <p class="text-xs text-slate-300 mt-4">
-          Built by Practitioners from SolarSquare, PhysicsWallah, Amazon &amp; Byju's + Dukhbhanjan Samooh (West Champaran SHG).
-        </p>
       </div>
     </div>
   </header>
 
-  <!-- Problem Section -->
-  <section id="problem" class="py-16 bg-white">
+  <!-- Complete Operational Roadmap -->
+  <section id="roadmap" class="py-16 bg-white border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">The Problem</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Low Unemployment Hides a Deep Quality &amp; Retention Crisis</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Execution Playbook</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Complete Sourcing-to-Retention Roadmap</h2>
+        <p class="text-slate-600 mt-2">From ITIs, college groups &amp; village SHGs to verified local MSME placements with 90+ day handholding.</p>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="grid md:grid-cols-4 gap-6">
         <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
-          <div class="text-4xl font-extrabold text-rose-600">8.25%</div>
-          <h3 class="font-bold text-slate-900 mt-2">Graduates in Matching Jobs</h3>
-          <p class="text-sm text-slate-600 mt-1">Over 91% of Indian graduates are mismatched or underemployed (PLFS 2023-24).</p>
+          <div class="text-xs font-bold text-blue-700 bg-blue-100 inline-block px-2.5 py-1 rounded-full mb-3">Phase 1 • Sourcing</div>
+          <h3 class="font-bold text-slate-900 mb-2">ITIs, Colleges &amp; SHGs</h3>
+          <p class="text-sm text-slate-600">Mobilize final-year youth via ITI placement cells, degree colleges &amp; Dukhbhanjan Samooh / Jeevika SHGs while mapping 20+ local MSME vacancies.</p>
         </div>
         <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
-          <div class="text-4xl font-extrabold text-amber-600">50.3%</div>
-          <h3 class="font-bold text-slate-900 mt-2">In Semi-Skilled Roles</h3>
-          <p class="text-sm text-slate-600 mt-1">Half of degree-holders work in elementary jobs below their qualification.</p>
+          <div class="text-xs font-bold text-teal-700 bg-teal-100 inline-block px-2.5 py-1 rounded-full mb-3">Phase 2 • Training</div>
+          <h3 class="font-bold text-slate-900 mb-2">Digital Literacy Sprint</h3>
+          <p class="text-sm text-slate-600">2–4 week smartphone-first Workplace Block: WhatsApp Business, Google Maps, UPI/KYC safety, Sheets, AI voice-to-text &amp; real employer CRM SOPs.</p>
         </div>
         <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
-          <div class="text-4xl font-extrabold text-blue-600">51.25%</div>
-          <h3 class="font-bold text-slate-900 mt-2">Youth Assessed Employable</h3>
-          <p class="text-sm text-slate-600 mt-1">Severe gap in workplace, communication, and digital readiness (India Skills Report).</p>
+          <div class="text-xs font-bold text-amber-700 bg-amber-100 inline-block px-2.5 py-1 rounded-full mb-3">Phase 3 • Placement</div>
+          <h3 class="font-bold text-slate-900 mb-2">Safe Match &amp; NAPS</h3>
+          <p class="text-sm text-slate-600">Proximity &amp; safety-zone matching for rural youth &amp; women. Turnkey NAPS/NATS registration, Aadhaar e-KYC &amp; digital apprenticeship contract setup.</p>
         </div>
         <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
-          <div class="text-4xl font-extrabold text-slate-900">40–60%</div>
-          <h3 class="font-bold text-slate-900 mt-2">MSME 90-Day Attrition</h3>
-          <p class="text-sm text-slate-600 mt-1">Local MSMEs &amp; regional ops teams lose half their hires within 90 days.</p>
+          <div class="text-xs font-bold text-emerald-700 bg-emerald-100 inline-block px-2.5 py-1 rounded-full mb-3">Phase 4 • Retention</div>
+          <h3 class="font-bold text-slate-900 mb-2">90+ Day Support</h3>
+          <p class="text-sm text-slate-600">Day 7, 30, 90 &amp; 180 vernacular WhatsApp + IVR counselor check-ins. 2-hour SLA on salary/workplace friction alerts to prevent early dropouts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 5-District Bihar Expansion Switcher -->
+  <section id="districts" class="py-16 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">12-Month Bihar Rollout</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Interactive District Demand &amp; Skill Map</h2>
+      </div>
+      <div class="flex flex-wrap justify-center gap-2 mb-8">
+        <button onclick="setDistrict('wc')" id="d-wc" class="px-4 py-2 rounded-full text-sm font-bold bg-teal-600 text-white">West Champaran (Pilot)</button>
+        <button onclick="setDistrict('ec')" id="d-ec" class="px-4 py-2 rounded-full text-sm font-bold bg-white border border-slate-300 text-slate-700">East Champaran</button>
+        <button onclick="setDistrict('mz')" id="d-mz" class="px-4 py-2 rounded-full text-sm font-bold bg-white border border-slate-300 text-slate-700">Muzaffarpur</button>
+        <button onclick="setDistrict('pt')" id="d-pt" class="px-4 py-2 rounded-full text-sm font-bold bg-white border border-slate-300 text-slate-700">Patna</button>
+        <button onclick="setDistrict('db')" id="d-db" class="px-4 py-2 rounded-full text-sm font-bold bg-white border border-slate-300 text-slate-700">Darbhanga</button>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm grid sm:grid-cols-4 gap-6 text-center">
+        <div><span class="text-xs text-slate-500">Mapped Local MSMEs</span><div id="distMsme" class="text-3xl font-extrabold text-slate-900 mt-1">25+</div></div>
+        <div><span class="text-xs text-slate-500">Verified Open Roles</span><div id="distRoles" class="text-3xl font-extrabold text-teal-600 mt-1">150+</div></div>
+        <div><span class="text-xs text-slate-500">Target Youth Cohort</span><div id="distYouth" class="text-3xl font-extrabold text-blue-600 mt-1">500</div></div>
+        <div><span class="text-xs text-slate-500">Top Hiring Cluster</span><div id="distCluster" class="text-base font-bold text-amber-600 mt-2">Solar EPC &amp; Agri-Retail</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MSME NAPS/NATS Helpdesk & Subsidy Calculator -->
+  <section id="naps" class="py-16 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">MSME Sahayata Kendra</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">NAPS / NATS Full Claim Helpdesk &amp; Calculator</h2>
+        <p class="text-slate-600 mt-2">We handle 100% of government portal compliance for just <strong>₹500/apprentice/month</strong> so Bihar MSMEs claim their stipend subsidies effortlessly.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-6 space-y-3">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex gap-3"><span class="font-extrabold text-teal-600">01</span><div><h4 class="font-bold text-sm">Employer Portal Setup</h4><p class="text-xs text-slate-600">Register on NAPS (apprenticeshipindia.gov.in) / NATS with PAN, Udyam &amp; Bank details.</p></div></div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex gap-3"><span class="font-extrabold text-teal-600">02</span><div><h4 class="font-bold text-sm">Aadhaar e-KYC &amp; Digital Contract</h4><p class="text-xs text-slate-600">Map hired ITI/graduate candidates and generate compliant 6–12 month contracts.</p></div></div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex gap-3"><span class="font-extrabold text-teal-600">03</span><div><h4 class="font-bold text-sm">Monthly Attendance &amp; DBT Payout</h4><p class="text-xs text-slate-600">Track monthly attendance and verify stipend payout via bank transfer / DBT.</p></div></div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex gap-3"><span class="font-extrabold text-teal-600">04</span><div><h4 class="font-bold text-sm">Reimbursement Claim &amp; Audit Locker</h4><p class="text-xs text-slate-600">File monthly subsidy claim (up to ₹1,500/mo per apprentice) &amp; store audit-ready proofs.</p></div></div>
+        </div>
+
+        <div class="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-6 sm:p-8">
+          <h3 class="text-lg font-bold text-amber-300 mb-4">MSME Subsidy Unlock Calculator</h3>
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-xs mb-1"><span>Number of Apprentices</span><span id="napsCountVal" class="font-bold text-teal-300">10 Apprentices</span></div>
+              <input type="range" id="napsCount" min="1" max="50" value="10" oninput="calcNaps()" class="w-full accent-teal-400">
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1"><span>Monthly Stipend / Apprentice</span><span id="napsStipVal" class="font-bold text-white">₹8,000</span></div>
+              <input type="range" id="napsStip" min="6000" max="15000" step="500" value="8000" oninput="calcNaps()" class="w-full accent-amber-400">
+            </div>
+            <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-700">
+              <div><span class="text-[11px] text-slate-400">Govt Subsidy (25%, cap ₹1.5k)</span><div id="napsSub" class="text-xl font-extrabold text-teal-400">₹15,000 / mo</div></div>
+              <div><span class="text-[11px] text-slate-400">KaushalSetu Fee (₹500/mo)</span><div id="napsFee" class="text-xl font-bold text-slate-200">₹5,000 / mo</div></div>
+            </div>
+            <div class="bg-emerald-950/70 border border-emerald-500/40 rounded-xl p-4 flex justify-between items-center">
+              <span class="text-xs font-semibold text-emerald-200">Net Monthly Savings Unlocked</span>
+              <span id="napsNet" class="text-2xl font-extrabold text-emerald-400">₹10,000 / mo</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -141,9 +190,7 @@
       <div class="text-center max-w-3xl mx-auto mb-10">
         <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Working MVP Prototype</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">AI Skill &amp; Readiness Passport Generator</h2>
-        <p class="text-slate-300 mt-2">Zero-friction onboarding built for rural Bihar youth—no heavy app download required.</p>
       </div>
-
       <div class="grid lg:grid-cols-2 gap-8 items-start">
         <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8">
           <form id="passportForm" class="space-y-4">
@@ -155,19 +202,13 @@
               <div>
                 <label class="block text-xs font-semibold text-slate-300 mb-1">Block (West Champaran)</label>
                 <select id="candBlock" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
-                  <option>Narkatiaganj</option>
-                  <option>Bettiah</option>
-                  <option>Bagaha</option>
-                  <option>Chanpatia</option>
-                  <option>Ramnagar</option>
+                  <option>Narkatiaganj</option><option>Bettiah</option><option>Bagaha</option><option>Chanpatia</option><option>Ramnagar</option>
                 </select>
               </div>
               <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1">Preferred Language</label>
-                <select id="candLang" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
-                  <option>Hindi + Bhojpuri</option>
-                  <option>Hindi</option>
-                  <option>English + Hindi</option>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Sourcing Channel</label>
+                <select id="candSource" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
+                  <option>ITI / Polytechnic</option><option>Degree College</option><option>Village SHG / Jeevika</option>
                 </select>
               </div>
             </div>
@@ -180,51 +221,25 @@
                 <option value="Logistics & Dispatch Coord">Logistics &amp; Dispatch Coord (₹15k–₹20k/mo)</option>
               </select>
             </div>
-            <button type="submit" class="w-full bg-teal-500 hover:bg-teal-600 text-slate-950 font-bold py-3 rounded-xl transition">
-              Generate Verified Skill Passport &amp; Match Jobs
-            </button>
+            <button type="submit" class="w-full bg-teal-500 hover:bg-teal-600 text-slate-950 font-bold py-3 rounded-xl transition">Generate Verified Skill Passport</button>
           </form>
         </div>
 
         <div id="printablePassport" class="bg-gradient-to-br from-teal-900/60 to-slate-800 border border-teal-500/40 rounded-2xl p-6 sm:p-8">
           <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
-            <div>
-              <span class="text-[11px] font-bold uppercase tracking-widest text-teal-300">Digital Skill &amp; Readiness Passport</span>
-              <h4 id="outName" class="text-2xl font-extrabold text-white mt-0.5">Amit Kumar</h4>
-            </div>
-            <span class="bg-teal-500/20 text-teal-300 border border-teal-400/30 text-xs font-bold px-3 py-1 rounded-full">
-              SIDH-Aligned
-            </span>
+            <div><span class="text-[11px] font-bold uppercase tracking-widest text-teal-300">Digital Skill Passport</span><h4 id="outName" class="text-2xl font-extrabold text-white mt-0.5">Amit Kumar</h4></div>
+            <span class="bg-teal-500/20 text-teal-300 border border-teal-400/30 text-xs font-bold px-3 py-1 rounded-full">SIDH-Aligned</span>
           </div>
-
           <div class="grid grid-cols-2 gap-4 text-sm mb-5">
-            <div>
-              <span class="text-slate-400 block text-xs">Location &amp; Safety Zone</span>
-              <span id="outBlock" class="font-semibold text-white">Narkatiaganj, West Champaran</span>
-            </div>
-            <div>
-              <span class="text-slate-400 block text-xs">Counselor Language</span>
-              <span id="outLang" class="font-semibold text-white">Hindi + Bhojpuri</span>
-            </div>
-            <div class="col-span-2">
-              <span class="text-slate-400 block text-xs">Matched Role (Verified Local Vacancy)</span>
-              <span id="outRole" class="font-semibold text-amber-300">Solar Field Sales Executive</span>
-            </div>
+            <div><span class="text-slate-400 block text-xs">Location</span><span id="outBlock" class="font-semibold text-white">Narkatiaganj, West Champaran</span></div>
+            <div><span class="text-slate-400 block text-xs">Channel</span><span id="outSource" class="font-semibold text-white">ITI / Polytechnic</span></div>
+            <div class="col-span-2"><span class="text-slate-400 block text-xs">Matched Role</span><span id="outRole" class="font-semibold text-amber-300">Solar Field Sales Executive</span></div>
           </div>
-
           <div class="bg-slate-900/70 rounded-xl p-4 mb-4">
-            <div class="flex justify-between text-xs mb-2">
-              <span class="text-slate-300 font-medium">AI Workplace Readiness Score</span>
-              <span class="text-teal-300 font-bold">84 / 100</span>
-            </div>
-            <div class="w-full bg-slate-700 rounded-full h-2.5">
-              <div class="bg-teal-400 h-2.5 rounded-full" style="width: 84%"></div>
-            </div>
+            <div class="flex justify-between text-xs mb-2"><span class="text-slate-300 font-medium">Digital Literacy &amp; SOP Score</span><span class="text-teal-300 font-bold">84 / 100</span></div>
+            <div class="w-full bg-slate-700 rounded-full h-2.5"><div class="bg-teal-400 h-2.5 rounded-full" style="width: 84%"></div></div>
           </div>
-
-          <button onclick="window.print()" class="w-full bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold py-2.5 rounded-lg transition">
-            🖨️ Print / Save Passport as PDF
-          </button>
+          <button onclick="window.print()" class="w-full bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold py-2.5 rounded-lg transition">🖨️ Print / Save Passport as PDF</button>
         </div>
       </div>
     </div>
@@ -232,310 +247,167 @@
 
   <!-- INTERACTIVE WHATSAPP CHURN-ALERT SIMULATOR -->
   <section id="whatsapp-sim" class="py-16 bg-slate-50 border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Retention Workflow Engine</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Interactive 30-90-180 Day WhatsApp Churn-Alert Simulator</h2>
-        <p class="text-slate-600 mt-2">Click a candidate reply below to see how KaushalSetu automatically detects early attrition risks and alerts our vernacular counselors.</p>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-5 mx-auto w-full max-w-sm bg-slate-900 rounded-[2rem] p-3 shadow-2xl border-4 border-slate-800">
+        <div class="bg-[#075E54] text-white px-4 py-3 rounded-t-2xl flex items-center justify-between">
+          <div><div class="font-bold text-sm">KaushalSetu Bot ✓</div><div class="text-[10px] text-emerald-200">Hindi / Bhojpuri Counselor</div></div>
+          <span class="text-xs bg-white/20 px-2 py-0.5 rounded">Day <span id="simDayLabel">30</span></span>
+        </div>
+        <div class="bg-[#ECE5DD] p-4 space-y-3 min-h-[240px] text-sm">
+          <div class="bg-white rounded-lg p-3 shadow-sm text-slate-800"><p id="simPrompt">नमस्ते अमित! आपकी नई नौकरी को 30 दिन पूरे हुए। क्या आपको इस महीने की पूरी सैलरी समय पर मिली?</p></div>
+          <div class="flex flex-col gap-2">
+            <button onclick="handleBotReply('ok')" class="bg-emerald-600 text-white text-xs font-semibold py-2 px-3 rounded-lg text-left">1️⃣ हाँ, समय पर पूरी सैलरी मिली</button>
+            <button onclick="handleBotReply('warn')" class="bg-amber-500 text-slate-950 text-xs font-semibold py-2 px-3 rounded-lg text-left">2️⃣ सैलरी में देरी हुई</button>
+            <button onclick="handleBotReply('risk')" class="bg-rose-600 text-white text-xs font-semibold py-2 px-3 rounded-lg text-left">3️⃣ काम/जगह की परेशानी है</button>
+          </div>
+          <div id="botResponse" class="hidden bg-[#DCF8C6] rounded-lg p-3 text-slate-800 text-xs font-medium"></div>
+        </div>
+        <div class="bg-white px-3 py-2 rounded-b-2xl flex justify-around text-xs font-bold border-t">
+          <button onclick="switchSimDay(30)" class="text-teal-700">Day 30</button>
+          <button onclick="switchSimDay(90)" class="text-slate-600">Day 90</button>
+          <button onclick="switchSimDay(180)" class="text-slate-600">Day 180</button>
+        </div>
       </div>
 
-      <div class="grid lg:grid-cols-12 gap-8 items-center">
-        <!-- Phone UI -->
-        <div class="lg:col-span-5 mx-auto w-full max-w-sm bg-slate-900 rounded-[2rem] p-3 shadow-2xl border-4 border-slate-800">
-          <div class="bg-[#075E54] text-white px-4 py-3 rounded-t-2xl flex items-center justify-between">
-            <div>
-              <div class="font-bold text-sm">KaushalSetu Bot ✓</div>
-              <div class="text-[10px] text-emerald-200">Hindi / Bhojpuri Counselor Engine</div>
-            </div>
-            <span class="text-xs bg-white/20 px-2 py-0.5 rounded">Day <span id="simDayLabel">30</span></span>
-          </div>
-          <div class="bg-[#ECE5DD] p-4 space-y-3 min-h-[250px] text-sm">
-            <div class="bg-white rounded-lg p-3 shadow-sm text-slate-800 max-w-[90%]">
-              <p id="simPrompt">नमस्ते अमित! आपकी नई नौकरी को 30 दिन पूरे हुए। क्या आपको इस महीने की पूरी सैलरी समय पर मिली?</p>
-            </div>
-            <div class="flex flex-col gap-2 pt-2">
-              <button onclick="handleBotReply('ok')" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold py-2 px-3 rounded-lg text-left transition">
-                1️⃣ हाँ, समय पर पूरी सैलरी मिली (All Good)
-              </button>
-              <button onclick="handleBotReply('warn')" class="bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-semibold py-2 px-3 rounded-lg text-left transition">
-                2️⃣ सैलरी में देरी हुई (Salary Delay)
-              </button>
-              <button onclick="handleBotReply('risk')" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold py-2 px-3 rounded-lg text-left transition">
-                3️⃣ मुझे काम/जगह की परेशानी है (Help Needed)
-              </button>
-            </div>
-            <div id="botResponse" class="hidden bg-[#DCF8C6] rounded-lg p-3 shadow-sm text-slate-800 text-xs font-medium mt-2"></div>
-          </div>
-          <div class="bg-white px-3 py-2 rounded-b-2xl flex justify-around text-xs font-bold border-t">
-            <button onclick="switchSimDay(30)" class="text-teal-700 hover:underline">Day 30</button>
-            <button onclick="switchSimDay(90)" class="text-slate-600 hover:text-teal-700">Day 90</button>
-            <button onclick="switchSimDay(180)" class="text-slate-600 hover:text-teal-700">Day 180</button>
-          </div>
-        </div>
-
-        <!-- Live Alert Panel -->
-        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-          <h3 class="text-lg font-bold text-slate-900 mb-4">Live Employer &amp; Counselor Alert Console</h3>
-          <div id="alertBox" class="p-5 rounded-xl border-2 border-emerald-200 bg-emerald-50 text-emerald-900 transition">
-            <div class="flex items-center justify-between mb-2">
-              <span class="font-bold text-sm" id="alertBadge">🟢 Status: Healthy (Low Risk)</span>
-              <span class="text-xs font-semibold">Cohort #1 • West Champaran</span>
-            </div>
-            <p id="alertDesc" class="text-sm">Click any button inside the WhatsApp phone simulator to test real-time escalation and intervention workflows.</p>
-          </div>
-
-          <div class="grid grid-cols-3 gap-4 mt-6 text-center">
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xs text-slate-500">Response SLA</div>
-              <div class="text-lg font-extrabold text-slate-900">&lt; 2 Hrs</div>
-            </div>
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xs text-slate-500">Channel</div>
-              <div class="text-lg font-extrabold text-slate-900">WhatsApp + IVR</div>
-            </div>
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xs text-slate-500">Retention Lift</div>
-              <div class="text-lg font-extrabold text-teal-600">+36%</div>
-            </div>
-          </div>
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Live Escalation Engine</span>
+        <h3 class="text-2xl font-extrabold text-slate-900 mt-1 mb-4">Employer &amp; Counselor Alert Console</h3>
+        <div id="alertBox" class="p-5 rounded-xl border-2 border-emerald-200 bg-emerald-50 text-emerald-900 transition">
+          <div class="flex items-center justify-between mb-2"><span class="font-bold text-sm" id="alertBadge">🟢 Status: Verified Retained</span><span class="text-xs font-semibold">West Champaran</span></div>
+          <p id="alertDesc" class="text-sm">Click any reply in the WhatsApp simulator to trigger real-time retention alerts.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EMPLOYER ROI & ATTRITION SAVINGS CALCULATOR -->
+  <!-- EMPLOYER ROI CALCULATOR & CHARTS -->
   <section id="roi" class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Business Logic &amp; ROI</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Employer ROI &amp; Attrition Savings Calculator</h2>
-        <p class="text-slate-600 mt-2">See why Bihar MSMEs &amp; Solar/Retail firms happily pay ₹4,000–₹8,000 per retained hire (split 50/50 at joining &amp; Day 90).</p>
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Unit Economics &amp; Charts</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Employer ROI &amp; 12-Month Growth</h2>
       </div>
-
-      <div class="grid lg:grid-cols-12 gap-8 bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
-        <div class="lg:col-span-6 space-y-6">
-          <div>
-            <div class="flex justify-between text-sm font-semibold mb-1">
-              <span>Entry-Level Hires per Year</span>
-              <span id="valHires" class="text-teal-700 font-bold">50 Hires</span>
-            </div>
-            <input type="range" id="inHires" min="10" max="500" step="10" value="50" oninput="calcROI()" class="w-full accent-teal-600">
-          </div>
-          <div>
-            <div class="flex justify-between text-sm font-semibold mb-1">
-              <span>Current 90-Day Attrition Rate</span>
-              <span id="valAttr" class="text-rose-600 font-bold">50%</span>
-            </div>
-            <input type="range" id="inAttr" min="20" max="75" step="5" value="50" oninput="calcROI()" class="w-full accent-rose-500">
-          </div>
-          <div>
-            <div class="flex justify-between text-sm font-semibold mb-1">
-              <span>Re-hiring &amp; Training Cost / Dropout</span>
-              <span id="valCost" class="text-slate-900 font-bold">₹15,000</span>
-            </div>
-            <input type="range" id="inCost" min="5000" max="30000" step="1000" value="15000" oninput="calcROI()" class="w-full accent-slate-800">
-          </div>
+      <div class="grid lg:grid-cols-12 gap-8 bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 mb-10">
+        <div class="lg:col-span-6 space-y-5">
+          <div><div class="flex justify-between text-sm font-semibold mb-1"><span>Hires / Year</span><span id="valHires" class="text-teal-700 font-bold">50 Hires</span></div><input type="range" id="inHires" min="10" max="500" step="10" value="50" oninput="calcROI()" class="w-full accent-teal-600"></div>
+          <div><div class="flex justify-between text-sm font-semibold mb-1"><span>Current 90-Day Attrition</span><span id="valAttr" class="text-rose-600 font-bold">50%</span></div><input type="range" id="inAttr" min="20" max="75" step="5" value="50" oninput="calcROI()" class="w-full accent-rose-500"></div>
+          <div><div class="flex justify-between text-sm font-semibold mb-1"><span>Re-hiring Cost / Dropout</span><span id="valCost" class="text-slate-900 font-bold">₹15,000</span></div><input type="range" id="inCost" min="5000" max="30000" step="1000" value="15000" oninput="calcROI()" class="w-full accent-slate-800"></div>
         </div>
-
-        <div class="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-6 flex flex-col justify-between">
-          <div class="grid grid-cols-2 gap-4">
-            <div>
-              <span class="text-xs text-slate-400">Current Annual Attrition Loss</span>
-              <div id="outLoss" class="text-2xl font-extrabold text-rose-400">₹3,75,000</div>
-            </div>
-            <div>
-              <span class="text-xs text-slate-400">With KaushalSetu (14% Attrition)</span>
-              <div id="outNewLoss" class="text-2xl font-extrabold text-teal-400">₹1,05,000</div>
-            </div>
-            <div>
-              <span class="text-xs text-slate-400">KaushalSetu B2B Fee (₹6k avg)</span>
-              <div id="outFee" class="text-xl font-bold text-slate-200">₹3,00,000</div>
-            </div>
-            <div>
-              <span class="text-xs text-slate-400">Gross Savings + NAPS Offset</span>
-              <div id="outSave" class="text-xl font-bold text-amber-300">₹2,70,000</div>
-            </div>
-          </div>
-          <div class="mt-6 pt-4 border-t border-slate-700 flex items-center justify-between">
-            <span class="text-sm text-slate-300">Direct Attrition Cost Reduction</span>
-            <span id="outPct" class="text-2xl font-extrabold text-emerald-400">72% Lower</span>
-          </div>
+        <div class="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-6 grid grid-cols-2 gap-4 items-center">
+          <div><span class="text-xs text-slate-400">Current Loss</span><div id="outLoss" class="text-2xl font-extrabold text-rose-400">₹3,75,000</div></div>
+          <div><span class="text-xs text-slate-400">With KaushalSetu</span><div id="outNewLoss" class="text-2xl font-extrabold text-teal-400">₹1,05,000</div></div>
+          <div><span class="text-xs text-slate-400">Annual Savings</span><div id="outSave" class="text-2xl font-extrabold text-amber-300">₹2,70,000</div></div>
+          <div><span class="text-xs text-slate-400">Attrition Drop</span><div id="outPct" class="text-2xl font-extrabold text-emerald-400">72% Lower</div></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DATA & CHARTS (Chart.js) -->
-  <section id="analytics" class="py-16 bg-slate-50 border-t border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Data-Driven Projections</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Retention Advantage &amp; 12-Month Revenue Trajectory</h2>
       </div>
 
       <div class="grid lg:grid-cols-2 gap-8">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="text-base font-bold text-slate-900 mb-4">90-Day Retention Rate: Status Quo vs. KaushalSetu (%)</h3>
-          <canvas id="retentionChart" height="220"></canvas>
-        </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="text-base font-bold text-slate-900 mb-4">12-Month Revenue Mix (₹ Lakhs) — Multi-Stream Model</h3>
-          <canvas id="revenueChart" height="220"></canvas>
-        </div>
+        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200"><h3 class="text-base font-bold mb-4">90-Day Retention Benchmark (%)</h3><canvas id="retentionChart" height="200"></canvas></div>
+        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200"><h3 class="text-base font-bold mb-4">12-Month Revenue Mix (₹ Lakhs)</h3><canvas id="revenueChart" height="200"></canvas></div>
       </div>
     </div>
   </section>
 
-  <!-- Team Section -->
-  <section id="team" class="py-16 bg-white border-t border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Founding Team (Team iamskm)</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Boardroom HR Systems + Village-Level Trust</h2>
-      </div>
-      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200">
-          <h3 class="text-xl font-bold text-slate-900">Shivam Kumar Mishra</h3>
-          <p class="text-sm font-semibold text-teal-600 mb-3">Co-Founder &amp; Lead</p>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            6+ years HR leadership across <strong>SolarSquare, PhysicsWallah, Amazon &amp; Toppr/Byju's</strong>. Onboarded 400+ staff with 92% 90-day retention and +22% sales productivity. Founder of <strong>Dukhbhanjan Samooh</strong> (farmers' SHG) in West Champaran.
-          </p>
-        </div>
-        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200">
-          <h3 class="text-xl font-bold text-slate-900">Vikas Kumar</h3>
-          <p class="text-sm font-semibold text-teal-600 mb-3">Co-Founder &amp; Operations</p>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Leads district-level youth mobilization, ITI/college tie-ups, and cohort delivery. Drives MSME onboarding, NAPS/NATS apprenticeship compliance, and manages 30-90-180 day vernacular counselor check-ins across Bihar.
-          </p>
-        </div>
-      </div>
+  <!-- Team & Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h3 class="text-white font-extrabold text-xl mb-1">KaushalSetu (Team iamskm)</h3>
+      <p class="text-sm text-teal-300 mb-4">Shivam Kumar Mishra (Co-Founder &amp; Lead) &amp; Vikas Kumar (Co-Founder &amp; Ops)</p>
+      <p class="text-xs text-slate-400">Narkatiaganj, West Champaran, Bihar • Built for National Startup Awards 6.0 &amp; Viksit Bharat@2047</p>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm">
-    <p class="text-white font-bold text-base mb-1">KaushalSetu (Team iamskm)</p>
-    <p>Narkatiaganj, West Champaran, Bihar • Built for National Startup Awards 6.0 &amp; Viksit Bharat@2047</p>
   </footer>
 
-  <!-- Interactive JS -->
   <script>
-    // 1. Passport Form
+    let isHindi = false;
+    function toggleLang() {
+      isHindi = !isHindi;
+      document.getElementById('heroTitle').innerHTML = isHindi
+        ? 'सर्टिफिकेट गिनने से <span class="text-teal-300">करियर गिनने तक</span>'
+        : 'From Counting Certificates to <span class="text-teal-300">Counting Careers</span>';
+      document.getElementById('langBtn').textContent = isHindi ? 'हिं | EN' : 'EN | हिं';
+    }
+
+    const districtData = {
+      wc: { msme: '25+', roles: '150+', youth: '500', cluster: 'Solar EPC & Agri-Retail' },
+      ec: { msme: '20+', roles: '120+', youth: '400', cluster: 'NBFC & Logistics Hubs' },
+      mz: { msme: '40+', roles: '260+', youth: '800', cluster: 'Retail & Telecom Ops' },
+      pt: { msme: '65+', roles: '450+', youth: '1,200', cluster: 'EdTech, Solar & Services' },
+      db: { msme: '22+', roles: '140+', youth: '450', cluster: 'Healthcare & Retail' }
+    };
+    function setDistrict(id) {
+      document.getElementById('distMsme').textContent = districtData[id].msme;
+      document.getElementById('distRoles').textContent = districtData[id].roles;
+      document.getElementById('distYouth').textContent = districtData[id].youth;
+      document.getElementById('distCluster').textContent = districtData[id].cluster;
+      ['wc','ec','mz','pt','db'].forEach(k => {
+        document.getElementById('d-'+k).className = k === id
+          ? 'px-4 py-2 rounded-full text-sm font-bold bg-teal-600 text-white'
+          : 'px-4 py-2 rounded-full text-sm font-bold bg-white border border-slate-300 text-slate-700';
+      });
+    }
+
+    function calcNaps() {
+      const c = parseInt(document.getElementById('napsCount').value);
+      const s = parseInt(document.getElementById('napsStip').value);
+      const subPer = Math.min(1500, s * 0.25);
+      const totalSub = c * subPer;
+      const fee = c * 500;
+      document.getElementById('napsCountVal').textContent = c + ' Apprentices';
+      document.getElementById('napsStipVal').textContent = '₹' + s.toLocaleString('en-IN');
+      document.getElementById('napsSub').textContent = '₹' + totalSub.toLocaleString('en-IN') + ' / mo';
+      document.getElementById('napsFee').textContent = '₹' + fee.toLocaleString('en-IN') + ' / mo';
+      document.getElementById('napsNet').textContent = '₹' + (totalSub - fee).toLocaleString('en-IN') + ' / mo';
+    }
+    calcNaps();
+
     document.getElementById('passportForm').addEventListener('submit', function(e) {
       e.preventDefault();
       document.getElementById('outName').textContent = document.getElementById('candName').value.trim();
       document.getElementById('outBlock').textContent = document.getElementById('candBlock').value + ', West Champaran';
-      document.getElementById('outLang').textContent = document.getElementById('candLang').value;
+      document.getElementById('outSource').textContent = document.getElementById('candSource').value;
       document.getElementById('outRole').textContent = document.getElementById('candRole').value.split(' (')[0];
     });
 
-    // 2. WhatsApp Churn-Alert Simulator
     const dayPrompts = {
       30: 'नमस्ते अमित! आपकी नई नौकरी को 30 दिन पूरे हुए। क्या आपको इस महीने की पूरी सैलरी समय पर मिली?',
-      90: 'बधाई हो अमित! 90 दिन पूरे हो गए। क्या आप अपनी टीम और काम करने के माहौल से संतुष्ट हैं?',
-      180: 'शानदार अमित! 6 महीने पूरे हुए। क्या आपको ग्रोथ, सुरक्षा और इंसेंटिव से जुड़ा कोई सहयोग चाहिए?'
+      90: 'बधाई हो अमित! 90 दिन पूरे हो गए। क्या आप अपनी टीम और काम के माहौल से संतुष्ट हैं?',
+      180: 'शानदार अमित! 6 महीने पूरे हुए। क्या आपको ग्रोथ और सुरक्षा से जुड़ा कोई सहयोग चाहिए?'
     };
-
-    function switchSimDay(day) {
-      document.getElementById('simDayLabel').textContent = day;
-      document.getElementById('simPrompt').textContent = dayPrompts[day];
+    function switchSimDay(d) {
+      document.getElementById('simDayLabel').textContent = d;
+      document.getElementById('simPrompt').textContent = dayPrompts[d];
       document.getElementById('botResponse').classList.add('hidden');
     }
-
-    function handleBotReply(type) {
-      const botRes = document.getElementById('botResponse');
-      const alertBox = document.getElementById('alertBox');
-      const badge = document.getElementById('alertBadge');
-      const desc = document.getElementById('alertDesc');
-      botRes.classList.remove('hidden');
-
-      if (type === 'ok') {
-        botRes.textContent = 'धन्यवाद अमित! आपका स्टेटस Verified Green मार्क कर दिया गया है। अगले चेक-इन में मिलते हैं।';
-        alertBox.className = 'p-5 rounded-xl border-2 border-emerald-200 bg-emerald-50 text-emerald-900 transition';
-        badge.textContent = '🟢 Status: Verified Retained (Low Risk)';
-        desc.textContent = 'Candidate confirmed timely salary and safe workplace. B2B 90-day outcome milestone updated on dashboard.';
-      } else if (type === 'warn') {
-        botRes.textContent = 'चिंता न करें! हमारे काउंसलर विकास जी अगले 2 घंटे में आपसे बात करेंगे और HR से संपर्क करेंगे।';
-        alertBox.className = 'p-5 rounded-xl border-2 border-amber-300 bg-amber-50 text-amber-950 transition';
-        badge.textContent = '🟡 Warning: Salary Delay Flagged';
-        desc.textContent = 'Automated ticket raised to Employer HR + local counselor assigned within 2 hours to prevent early resignation.';
-      } else {
-        botRes.textContent = 'आपकी सुरक्षा और सुविधा हमारी प्राथमिकता है। हमारे लोकल मेंटर आपको तुरंत कॉल कर रहे हैं।';
-        alertBox.className = 'p-5 rounded-xl border-2 border-rose-400 bg-rose-50 text-rose-950 transition';
-        badge.textContent = '🔴 HIGH RISK: Early Churn Alert Triggered!';
-        desc.textContent = 'Immediate escalation sent to West Champaran Cluster Lead. Counselor intervention scheduled to resolve relocation/workplace friction.';
-      }
+    function handleBotReply(t) {
+      const r = document.getElementById('botResponse'), b = document.getElementById('alertBox'), g = document.getElementById('alertBadge'), d = document.getElementById('alertDesc');
+      r.classList.remove('hidden');
+      if (t === 'ok') { r.textContent = 'धन्यवाद अमित! आपका स्टेटस Verified Green मार्क हो गया।'; b.className='p-5 rounded-xl border-2 border-emerald-200 bg-emerald-50 text-emerald-900'; g.textContent='🟢 Verified Retained'; d.textContent='Candidate confirmed timely salary and safe workplace.'; }
+      else if (t === 'warn') { r.textContent = 'हमारे काउंसलर अगले 2 घंटे में आपसे और HR से बात करेंगे।'; b.className='p-5 rounded-xl border-2 border-amber-300 bg-amber-50 text-amber-950'; g.textContent='🟡 Salary Delay Flagged'; d.textContent='Ticket raised to Employer HR + counselor assigned within 2 hours.'; }
+      else { r.textContent = 'हमारे लोकल मेंटर आपको तुरंत कॉल कर रहे हैं।'; b.className='p-5 rounded-xl border-2 border-rose-400 bg-rose-50 text-rose-950'; g.textContent='🔴 HIGH RISK: Churn Alert!'; d.textContent='Immediate escalation sent to West Champaran Cluster Lead.'; }
     }
 
-    // 3. Employer ROI Calculator
     function calcROI() {
-      const hires = parseInt(document.getElementById('inHires').value);
-      const attr = parseInt(document.getElementById('inAttr').value) / 100;
-      const cost = parseInt(document.getElementById('inCost').value);
-
-      const oldLoss = Math.round(hires * attr * cost);
-      const newLoss = Math.round(hires * 0.14 * cost);
-      const saved = oldLoss - newLoss;
-      const fee = hires * 6000;
-      const pct = Math.round(((oldLoss - newLoss) / oldLoss) * 100);
-
-      document.getElementById('valHires').textContent = hires + ' Hires';
-      document.getElementById('valAttr').textContent = Math.round(attr * 100) + '%';
-      document.getElementById('valCost').textContent = '₹' + cost.toLocaleString('en-IN');
-      document.getElementById('outLoss').textContent = '₹' + oldLoss.toLocaleString('en-IN');
-      document.getElementById('outNewLoss').textContent = '₹' + newLoss.toLocaleString('en-IN');
-      document.getElementById('outFee').textContent = '₹' + fee.toLocaleString('en-IN');
-      document.getElementById('outSave').textContent = '₹' + saved.toLocaleString('en-IN');
-      document.getElementById('outPct').textContent = pct + '% Lower';
+      const h = parseInt(document.getElementById('inHires').value), a = parseInt(document.getElementById('inAttr').value)/100, c = parseInt(document.getElementById('inCost').value);
+      const oldL = Math.round(h*a*c), newL = Math.round(h*0.14*c), save = oldL-newL;
+      document.getElementById('valHires').textContent = h+' Hires';
+      document.getElementById('valAttr').textContent = Math.round(a*100)+'%';
+      document.getElementById('valCost').textContent = '₹'+c.toLocaleString('en-IN');
+      document.getElementById('outLoss').textContent = '₹'+oldL.toLocaleString('en-IN');
+      document.getElementById('outNewLoss').textContent = '₹'+newL.toLocaleString('en-IN');
+      document.getElementById('outSave').textContent = '₹'+save.toLocaleString('en-IN');
+      document.getElementById('outPct').textContent = Math.round((save/oldL)*100)+'% Lower';
     }
     calcROI();
 
-    // 4. Chart.js Graphs
     new Chart(document.getElementById('retentionChart'), {
       type: 'bar',
-      data: {
-        labels: ['PMKVY / Traditional', 'Job Portals (No Support)', 'KaushalSetu Pilot Target', 'Founder Proven Benchmark'],
-        datasets: [{
-          label: '90-Day Retention %',
-          data: [43, 50, 86, 92],
-          backgroundColor: ['#94a3b8', '#f59e0b', '#14b8a6', '#0f172a'],
-          borderRadius: 8
-        }]
-      },
-      options: {
-        responsive: true,
-        plugins: { legend: { display: false } },
-        scales: { y: { beginAtZero: true, max: 100 } }
-      }
+      data: { labels: ['PMKVY', 'Job Portals', 'KaushalSetu Pilot', 'Founder Benchmark'], datasets: [{ data: [43, 50, 86, 92], backgroundColor: ['#94a3b8','#f59e0b','#14b8a6','#0f172a'], borderRadius: 8 }] },
+      options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, max: 100 } } }
     });
-
     new Chart(document.getElementById('revenueChart'), {
       type: 'line',
-      data: {
-        labels: ['Month 2', 'Month 4', 'Month 6', 'Month 8', 'Month 10', 'Month 12'],
-        datasets: [
-          {
-            label: 'B2B Hiring (60%)',
-            data: [1.5, 4.0, 7.5, 11.0, 15.0, 21.0],
-            borderColor: '#0d9488',
-            backgroundColor: 'rgba(13,148,136,0.1)',
-            fill: true,
-            tension: 0.35
-          },
-          {
-            label: 'B2G/CSR + NAPS (40%)',
-            data: [0.5, 1.8, 4.2, 6.8, 9.5, 14.0],
-            borderColor: '#f59e0b',
-            backgroundColor: 'rgba(245,158,11,0.1)',
-            fill: true,
-            tension: 0.35
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        scales: { y: { beginAtZero: true } }
-      }
+      data: { labels: ['M2','M4','M6','M8','M10','M12'], datasets: [{ label: 'B2B (60%)', data: [1.5,4,7.5,11,15,21], borderColor: '#0d9488', fill: true, backgroundColor: 'rgba(13,148,136,0.1)', tension: 0.35 }, { label: 'B2G/CSR + NAPS (40%)', data: [0.5,1.8,4.2,6.8,9.5,14], borderColor: '#f59e0b', fill: true, backgroundColor: 'rgba(245,158,11,0.1)', tension: 0.35 }] },
+      options: { scales: { y: { beginAtZero: true } } }
     });
   </script>
 </body>
