@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KaushalSetu | From Counting Certificates to Counting Careers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+    .gradient-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0d9488 100%); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Custom SVG Logo -->
+      <a href="#" class="flex items-center gap-2.5">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="40" height="40" rx="10" fill="#0F172A"/>
+          <path d="M8 26C12 16 28 16 32 26" stroke="#14B8A6" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M13 26V20M20 26V17.5M27 26V20" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="20" cy="11.5" r="3" fill="#F59E0B"/>
+        </svg>
+        <div class="leading-tight">
+          <span class="font-extrabold text-xl tracking-tight text-slate-900">Kaushal<span class="text-teal-600">Setu</span></span>
+          <span class="block text-[10px] font-semibold uppercase tracking-wider text-slate-500">West Champaran • Bihar</span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#problem" class="hover:text-teal-600">Problem</a>
+        <a href="#solution" class="hover:text-teal-600">3-Pillar Engine</a>
+        <a href="#mvp" class="text-teal-700 font-semibold">Live MVP Demo</a>
+        <a href="#model" class="hover:text-teal-600">Business Model</a>
+        <a href="#team" class="hover:text-teal-600">Team</a>
+      </div>
+
+      <a href="#mvp" class="bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow transition">
+        Try Live MVP →
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="gradient-hero text-white py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-3.5 py-1 text-xs font-semibold text-amber-300 mb-6">
+          <span>🏆 National Startup Awards 6.0 Shortlisted</span>
+          <span>•</span>
+          <span>Team iamskm</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+          From Counting Certificates to <span class="text-teal-300">Counting Careers</span>
+        </h1>
+        <p class="text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl">
+          An outcome-linked, district-level Skill-to-Retention platform built from <strong>Narkatiaganj, West Champaran (Bihar)</strong> for <strong>Viksit Bharat@2047</strong>. We bridge rural talent with verified local jobs through WhatsApp-first onboarding and 1-3-6 month retention tracking.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#mvp" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+            Generate AI Skill Passport
+          </a>
+          <a href="#dashboard" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+            View Retention Dashboard
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Proof Card -->
+      <div class="lg:col-span-5 bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-6 shadow-2xl">
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-300 mb-4">Founder's Proven HR Benchmark</h3>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-slate-900/50 rounded-xl p-4">
+            <div class="text-3xl font-extrabold text-white">400+</div>
+            <div class="text-xs text-slate-300 mt-1">Employees Onboarded & Scaled</div>
+          </div>
+          <div class="bg-slate-900/50 rounded-xl p-4">
+            <div class="text-3xl font-extrabold text-teal-300">92%</div>
+            <div class="text-xs text-slate-300 mt-1">90-Day Retention Achieved</div>
+          </div>
+          <div class="bg-slate-900/50 rounded-xl p-4">
+            <div class="text-3xl font-extrabold text-amber-300">+22%</div>
+            <div class="text-xs text-slate-300 mt-1">Sales Productivity Lift</div>
+          </div>
+          <div class="bg-slate-900/50 rounded-xl p-4">
+            <div class="text-3xl font-extrabold text-white">6+ Yrs</div>
+            <div class="text-xs text-slate-300 mt-1">HR Leadership Experience</div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-300 mt-4">
+          Built by Practitioners from SolarSquare, PhysicsWallah, Amazon &amp; Byju's + Dukhbhanjan Samooh (West Champaran SHG).
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Problem Section -->
+  <section id="problem" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">The Problem</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Low Unemployment Hides a Deep Quality &amp; Retention Crisis</h2>
+        <p class="text-slate-600 mt-3">In rural Bihar, degree-holders graduate without basic digital SOPs, forcing early dropouts and high attrition for local MSMEs.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+          <div class="text-4xl font-extrabold text-rose-600">8.25%</div>
+          <h3 class="font-bold text-slate-900 mt-2">Graduates in Matching Jobs</h3>
+          <p class="text-sm text-slate-600 mt-1">Over 91% of Indian graduates are mismatched or underemployed (PLFS 2023-24).</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+          <div class="text-4xl font-extrabold text-amber-600">50.3%</div>
+          <h3 class="font-bold text-slate-900 mt-2">In Semi-Skilled Roles</h3>
+          <p class="text-sm text-slate-600 mt-1">Half of degree-holders work in elementary jobs below their qualification.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+          <div class="text-4xl font-extrabold text-blue-600">51.25%</div>
+          <h3 class="font-bold text-slate-900 mt-2">Youth Assessed Employable</h3>
+          <p class="text-sm text-slate-600 mt-1">Severe gap in workplace, communication, and digital readiness (India Skills Report).</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+          <div class="text-4xl font-extrabold text-slate-900">40–60%</div>
+          <h3 class="font-bold text-slate-900 mt-2">MSME 90-Day Attrition</h3>
+          <p class="text-sm text-slate-600 mt-1">Local MSMEs &amp; regional ops teams lose half their hires within 90 days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Pillar Solution -->
+  <section id="solution" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Our Solution</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">The 3-Pillar Skill-to-Retention Engine</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 font-extrabold text-xl flex items-center justify-center mb-5">01</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">District Demand &amp; Skill Mapping</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Hyper-local talent graph profiling rural graduates, ITI youth, and women in West Champaran. Bi-annual employer audits capture real hiring demand from MSMEs, solar, retail, logistics, and edtech—eliminating zero-absorption training.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 font-extrabold text-xl flex items-center justify-center mb-5">02</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Employer-Integrated Workplace Block</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            2–4 week practical sprint built on actual employer SOPs (CRM, digital literacy, customer handling). Structured on-the-job immersion cuts employer onboarding and early training costs by up to 40%.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 font-extrabold text-xl flex items-center justify-center mb-5">03</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">1-3-6 Month Retention Tracker</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Our headline metric is <strong>6-Month Retention</strong>, not exam certificates. Automated WhatsApp/IVR + Hindi/Bhojpuri human counselor check-ins at Day 30, 90, and 180 flag workplace or relocation issues early to prevent dropouts.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE LIVE MVP SECTION -->
+  <section id="mvp" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Working MVP Prototype</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Interactive Candidate Skill Passport &amp; WhatsApp Bot</h2>
+        <p class="text-slate-300 mt-3">Test our zero-friction onboarding built for rural Bihar youth—no heavy app download required.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <!-- Input Form -->
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8">
+          <h3 class="text-lg font-bold text-white mb-5">Create Your KaushalSetu Skill Passport</h3>
+          <form id="passportForm" class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Full Name (Candidate)</label>
+              <input type="text" id="candName" value="Amit Kumar" required class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Block (West Champaran)</label>
+                <select id="candBlock" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
+                  <option>Narkatiaganj</option>
+                  <option>Bettiah</option>
+                  <option>Bagaha</option>
+                  <option>Chanpatia</option>
+                  <option>Ramnagar</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Preferred Language</label>
+                <select id="candLang" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
+                  <option>Hindi + Bhojpuri</option>
+                  <option>Hindi</option>
+                  <option>English + Hindi</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Target Role Cluster</label>
+              <select id="candRole" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
+                <option value="Solar Field Sales Executive">Solar Field Sales Executive (₹18k–₹24k/mo)</option>
+                <option value="NBFC / Microfinance Ops">NBFC / Microfinance Ops (₹16k–₹22k/mo)</option>
+                <option value="Retail Store Associate">Retail Store Associate (₹14k–₹18k/mo)</option>
+                <option value="Logistics & Dispatch Coord">Logistics &amp; Dispatch Coord (₹15k–₹20k/mo)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">WhatsApp Number (for 1-3-6 Month Check-ins)</label>
+              <input type="tel" id="candPhone" value="+91 98765 43210" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-teal-400">
+            </div>
+            <button type="submit" class="w-full bg-teal-500 hover:bg-teal-600 text-slate-950 font-bold py-3 rounded-xl transition">
+              Generate Verified Skill Passport &amp; Match Jobs
+            </button>
+          </form>
+        </div>
+
+        <!-- Output Card -->
+        <div class="bg-gradient-to-br from-teal-900/60 to-slate-800 border border-teal-500/40 rounded-2xl p-6 sm:p-8">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-teal-300">Digital Skill &amp; Readiness Passport</span>
+              <h4 id="outName" class="text-2xl font-extrabold text-white mt-0.5">Amit Kumar</h4>
+            </div>
+            <span class="bg-teal-500/20 text-teal-300 border border-teal-400/30 text-xs font-bold px-3 py-1 rounded-full">
+              SIDH-Aligned
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 text-sm mb-6">
+            <div>
+              <span class="text-slate-400 block text-xs">Location &amp; Safety Zone</span>
+              <span id="outBlock" class="font-semibold text-white">Narkatiaganj, West Champaran</span>
+            </div>
+            <div>
+              <span class="text-slate-400 block text-xs">Counselor Language</span>
+              <span id="outLang" class="font-semibold text-white">Hindi + Bhojpuri</span>
+            </div>
+            <div class="col-span-2">
+              <span class="text-slate-400 block text-xs">Matched Role (Verified Local Vacancy)</span>
+              <span id="outRole" class="font-semibold text-amber-300">Solar Field Sales Executive</span>
+            </div>
+          </div>
+
+          <div class="bg-slate-900/70 rounded-xl p-4 mb-5">
+            <div class="flex justify-between text-xs mb-2">
+              <span class="text-slate-300 font-medium">AI Workplace Readiness Score</span>
+              <span class="text-teal-300 font-bold">84 / 100</span>
+            </div>
+            <div class="w-full bg-slate-700 rounded-full h-2.5">
+              <div class="bg-teal-400 h-2.5 rounded-full" style="width: 84%"></div>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-2">
+              Next Step: 3-Week Employer-Integrated Workplace Block (CRM + Field SOPs).
+            </p>
+          </div>
+
+          <div class="bg-emerald-950/60 border border-emerald-500/30 rounded-xl p-4 text-xs text-emerald-200">
+            <strong>WhatsApp Bot Active:</strong> नमस्ते <span id="waName">Amit Kumar</span>! आपका KaushalSetu पासपोर्ट तैयार है। Day 30, 90, और 180 पर हमारे काउंसलर आपसे सैलरी और सेफ्टी के बारे में बात करेंगे।
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Retention Dashboard -->
+      <div id="dashboard" class="mt-14 bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div>
+            <h3 class="text-xl font-bold text-white">Employer &amp; Governance Retention Dashboard (Live Simulation)</h3>
+            <p class="text-xs text-slate-400">Pilot Cohort 1 — West Champaran (100 Placed Youth)</p>
+          </div>
+          <div class="flex bg-slate-900 p-1 rounded-lg border border-slate-700">
+            <button onclick="setRetention(30)" id="btn30" class="px-4 py-1.5 rounded-md text-xs font-bold bg-teal-500 text-slate-950">Day 30</button>
+            <button onclick="setRetention(90)" id="btn90" class="px-4 py-1.5 rounded-md text-xs font-bold text-slate-300 hover:text-white">Day 90</button>
+            <button onclick="setRetention(180)" id="btn180" class="px-4 py-1.5 rounded-md text-xs font-bold text-slate-300 hover:text-white">Day 180</button>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-4 gap-4">
+          <div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+            <span class="text-xs text-slate-400">Active Retention Rate</span>
+            <div id="retRate" class="text-3xl font-extrabold text-teal-400 mt-1">94%</div>
+          </div>
+          <div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+            <span class="text-xs text-slate-400">Salary Verified (UPI/Bank)</span>
+            <div id="retSal" class="text-3xl font-extrabold text-white mt-1">94 / 100</div>
+          </div>
+          <div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+            <span class="text-xs text-slate-400">Early Churn Alerts Resolved</span>
+            <div id="retAlert" class="text-3xl font-extrabold text-amber-400 mt-1">6</div>
+          </div>
+          <div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+            <span class="text-xs text-slate-400">Avg. Monthly Income Lift</span>
+            <div id="retLift" class="text-3xl font-extrabold text-emerald-400 mt-1">+₹4,200</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Model -->
+  <section id="model" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Sustainable Revenue</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Outcome-Linked Multi-Stream Business Model</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border-2 border-teal-500 p-6 bg-teal-50/40">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold uppercase text-teal-700">Stream 1 • B2B</span>
+            <span class="bg-teal-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-full">60% Revenue</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Employer Hiring &amp; Retention Fee</h3>
+          <div class="text-2xl font-extrabold text-slate-900 my-3">₹4,000 – ₹8,000 <span class="text-xs font-medium text-slate-500">/ hire</span></div>
+          <p class="text-sm text-slate-600">Split 50% at joining and 50% upon completing 90-day retention. Buyers: Solar EPCs, EdTech, NBFCs, Retail, Logistics &amp; MSMEs.</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold uppercase text-blue-700">Stream 2 • B2G &amp; CSR</span>
+            <span class="bg-blue-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-full">25% Revenue</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Outcome-Tracking Partner</h3>
+          <div class="text-2xl font-extrabold text-slate-900 my-3">₹1,200 – ₹2,000 <span class="text-xs font-medium text-slate-500">/ trainee</span></div>
+          <p class="text-sm text-slate-600">6-month post-placement verification, counseling &amp; analytics for BSDM, District Skill Committees, and CSR foundations.</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold uppercase text-amber-700">Stream 3 • MSME SaaS</span>
+            <span class="bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full">15% Revenue</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">NAPS/NATS Compliance</h3>
+          <div class="text-2xl font-extrabold text-slate-900 my-3">₹500 <span class="text-xs font-medium text-slate-500">/ apprentice / mo</span></div>
+          <p class="text-sm text-slate-600">Turnkey portal registration, stipend claims, and audits—unlocking govt subsidies for small Bihar businesses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Founding Team (Team iamskm)</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Built by Practitioners Who Know Both the Boardroom &amp; the Village</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+          <h3 class="text-xl font-bold text-slate-900">Shivam Kumar Mishra</h3>
+          <p class="text-sm font-semibold text-teal-600 mb-3">Co-Founder &amp; Lead</p>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            6+ years HR leadership across <strong>SolarSquare, PhysicsWallah, Amazon &amp; Toppr/Byju's</strong>. Onboarded 400+ staff with 92% 90-day retention and +22% sales productivity. Founder of <strong>Dukhbhanjan Samooh</strong> (farmers' SHG) in West Champaran.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+          <h3 class="text-xl font-bold text-slate-900">Vikas Kumar</h3>
+          <p class="text-sm font-semibold text-teal-600 mb-3">Co-Founder &amp; Operations</p>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Leads district-level youth mobilization, ITI/college tie-ups, and cohort delivery. Drives MSME onboarding, NAPS/NATS apprenticeship compliance, and manages 30-90-180 day vernacular counselor check-ins across Bihar.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-10 text-center text-sm">
+    <p class="text-white font-bold text-base mb-1">KaushalSetu (Team iamskm)</p>
+    <p>Narkatiaganj, West Champaran, Bihar • Built for National Startup Awards 6.0 &amp; Viksit Bharat@2047</p>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Passport Form Update
+    document.getElementById('passportForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('candName').value.trim();
+      const block = document.getElementById('candBlock').value;
+      const lang = document.getElementById('candLang').value;
+      const role = document.getElementById('candRole').value.split(' (')[0];
+
+      document.getElementById('outName').textContent = name;
+      document.getElementById('waName').textContent = name;
+      document.getElementById('outBlock').textContent = block + ', West Champaran';
+      document.getElementById('outLang').textContent = lang;
+      document.getElementById('outRole').textContent = role;
+    });
+
+    // Retention Dashboard Toggle
+    const retentionData = {
+      30: { rate: '94%', sal: '94 / 100', alert: '6', lift: '+₹4,200' },
+      90: { rate: '86%', sal: '86 / 100', alert: '11', lift: '+₹5,500' },
+      180: { rate: '82%', sal: '82 / 100', alert: '14', lift: '+₹6,800' }
+    };
+
+    function setRetention(days) {
+      document.getElementById('retRate').textContent = retentionData[days].rate;
+      document.getElementById('retSal').textContent = retentionData[days].sal;
+      document.getElementById('retAlert').textContent = retentionData[days].alert;
+      document.getElementById('retLift').textContent = retentionData[days].lift;
+
+      [30, 90, 180].forEach(d => {
+        const btn = document.getElementById('btn' + d);
+        if (d === days) {
+          btn.className = 'px-4 py-1.5 rounded-md text-xs font-bold bg-teal-500 text-slate-950';
+        } else {
+          btn.className = 'px-4 py-1.5 rounded-md text-xs font-bold text-slate-300 hover:text-white';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
